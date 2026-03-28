@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\Denis\Documents\projects C++\Maze\main.cpp(42,13): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\Denis\Documents\projects C++\Maze\main.cpp(43,13): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Maze.vcxproj -> C:\Users\Denis\Documents\projects C++\Maze\x64\Debug\Maze.exe
